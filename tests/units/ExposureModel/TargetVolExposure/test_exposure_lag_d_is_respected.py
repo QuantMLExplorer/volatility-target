@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from src.Exposure.TargetVolExposure import TargetVolExposure
+from src.ExposureModel.TargetVolExposure import TargetVolExposure
 
 """Ce test s'assure que le décalage d est respecté : modifier un rendement au jour k0
 ne change pas E avant k0 + d, mais change E(k0 + d).

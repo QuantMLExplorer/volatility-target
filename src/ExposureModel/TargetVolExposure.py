@@ -2,7 +2,7 @@
 import numpy as np
 import pandas as pd
 from src.Config.IndexParams import IndexParams
-from src.Exposure.BaseExposureModel import BaseExposureModel
+from src.ExposureModel.BaseExposureModel import BaseExposureModel
 from src.VolatilityEstimator.BaseVolatilityEstimator import BaseVolatilityEstimator
 from src.VolatilityEstimator.EwmaMaxVolatilityEstimator import EwmaMaxVolatilityEstimator
 

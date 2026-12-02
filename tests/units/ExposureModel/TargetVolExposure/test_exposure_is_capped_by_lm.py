@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from src.Exposure.TargetVolExposure import TargetVolExposure
+from src.ExposureModel.TargetVolExposure import TargetVolExposure
 
 """Ce test s'assure que : 
 
